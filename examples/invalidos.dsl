@@ -1,0 +1,1 @@
+si presion > 100 entonces
